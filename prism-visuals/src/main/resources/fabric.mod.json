@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "prismvisuals",
+  "version": "${version}",
+  "name": "Prism Visuals",
+  "description": "Visual-only PvP HUD and effects. No gameplay automation.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.prismvisuals.PrismVisuals"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
